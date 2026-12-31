@@ -1,0 +1,33 @@
+case alphabet-length PASS alphabet has 58 symbols
+case alphabet-first PASS alphabet[0] is r
+case alphabet-unique PASS alphabet symbols unique
+case alphabet-excludes-zero PASS digit 0 excluded
+case alphabet-excludes-capital-o PASS capital O excluded
+case alphabet-excludes-capital-i PASS capital I excluded
+case alphabet-excludes-lower-l PASS lowercase l excluded
+case type-account PASS AccountID prefix 0
+case type-node-public PASS NodePublic prefix 28
+case type-node-private PASS NodePrivate prefix 32
+case type-account-public PASS AccountPublic prefix 35
+case type-account-secret PASS AccountSecret prefix 34
+case checksum-length PASS checksum is 4 bytes
+case checksum-double PASS checksum is double sha256 prefix
+case leading-zero PASS two leading zero bytes become rr prefix
+case leading-zero-roundtrip PASS leading zeros roundtrip
+case raw-roundtrip PASS raw bytes roundtrip
+case account-roundtrip PASS account payload roundtrip
+case account-prefix-r PASS account token starts with r
+case node-roundtrip PASS node public payload roundtrip
+case wrong-type-rejected PASS wrong type rejected
+case invalid-char-rejected PASS invalid character 0 rejected
+case short-rejected PASS too short token rejected
+case bad-checksum-rejected PASS corrupted checksum rejected
+case empty-raw PASS empty bytes encode empty
+case single-zero PASS single zero byte encodes r
+case decode-r PASS r decodes to zero byte
+case payload-length-preserved PASS payload length preserved
+case unknown-type-rejected PASS unknown type rejected
+case distinct-types-distinct-tokens PASS same payload different type differs
+cases=30 passed=30 failed=0
+results_sha256=24b5263008193993bef73b7f5ae88408862907cd4f1af9b98cd038bf35e22e35
+HARNESS OK
